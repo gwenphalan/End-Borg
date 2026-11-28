@@ -568,6 +568,10 @@ Scope {
         function isSecure(): bool {
             return lock.locked && lock.secure;
         }
+        function promptStatus(): string {
+            return JSON.stringify({startupInitialized: root.startupInitialized,
+                screenLocked: GlobalStates.screenLocked});
+        }
         function bedtimeStatus(): string {
             return JSON.stringify({enabled:root.bedtimeEnabled,
                 screenLocked:GlobalStates.screenLocked, secure:lock.locked && lock.secure,
