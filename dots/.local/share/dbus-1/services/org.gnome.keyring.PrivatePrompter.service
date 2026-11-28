@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=org.gnome.keyring.PrivatePrompter
+Exec=/usr/bin/python3 /home/gwenp/.config/quickshell/ii/scripts/keyring/prompt_guard.py
