@@ -146,6 +146,8 @@ def safe_tests(env: dict[str, str], python: str, lens_python: str | None) -> lis
     """Explicit allowlist: pure logic, source contracts, temporary profile stores."""
     scripts = SHELL_ROOT / "scripts"
     tests = [
+        ("tests/test_steam_workspace.lua",
+         ["lua", "tests/test_steam_workspace.lua"], ROOT),
         ("scripts/test_bedlock_lan_status.py",
          [python, "-B", "-m", "unittest", "-q", "test_bedlock_lan_status"], scripts),
         ("scripts/tests/test_launcher_helpers.py",
